@@ -1,0 +1,39 @@
+body {
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+}
+
+.flag {
+    width: 360px;
+    height: 240px;
+    position: relative;
+    border: 2px solid #000;
+}
+
+.kiri {
+    background-color: darkblue;
+    width: 33.33%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.tengah {
+    background-color: white;
+    width: 33.33%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 33.33%;
+}
+
+.kanan {
+    background-color: #ce2b37;
+    width: 33.34%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
